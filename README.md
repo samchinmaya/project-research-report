@@ -11,6 +11,10 @@ The PDF is saved in the project's own `docs/` folder and kept out of git by defa
 - **Paper layout:** A4, serif type, captioned tables and code listings, numbered references.
 - **No secrets:** only variable names from `.env` files, never values.
 
+## Where it comes from
+
+This skill is the workflow I used to write the research report for my [n8n clone](https://github.com/samchinmaya/n8n), a workflow automation engine built with Bun, Elysia and PostgreSQL: a 10-page paper covering its design, implementation, verification and known limitations. I packaged the same steps and paper layout here so any project can get one.
+
 ## Install
 
 In Claude Code:
