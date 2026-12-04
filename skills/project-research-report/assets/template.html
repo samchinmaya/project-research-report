@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>REPORT TITLE</title>
+<style>
+  @page { size: A4; margin: 22mm 22mm; }
+  body { font-family: "Times New Roman", Times, Georgia, serif; font-size: 11pt; line-height: 1.45; color: #111; }
+  h1 { font-size: 16pt; text-align: center; margin: 0 0 6px; }
+  .author { text-align: center; font-size: 10.5pt; margin-bottom: 18px; }
+  .abstract { margin: 0 24px 16px; font-size: 10pt; text-align: justify; }
+  .abstract b { display: block; text-align: center; margin-bottom: 4px; }
+  h2 { font-size: 12pt; margin: 16px 0 4px; break-after: avoid; }
+  h3 { font-size: 11pt; font-style: italic; font-weight: normal; margin: 10px 0 2px; break-after: avoid; }
+  p { margin: 4px 0; text-align: justify; }
+  code { font-family: Menlo, Consolas, monospace; font-size: 9pt; }
+  pre { font-family: Menlo, Consolas, monospace; font-size: 8.5pt; line-height: 1.35; background: #f6f6f6; border-left: 2px solid #999; padding: 6px 8px; margin: 6px 0 2px; white-space: pre-wrap; break-inside: avoid; }
+  .listing { font-size: 9.5pt; margin: 0 0 8px; }
+  table { border-collapse: collapse; width: 100%; margin: 8px 0; font-size: 9.5pt; break-inside: avoid; }
+  th, td { border-top: 1px solid #999; border-bottom: 1px solid #999; padding: 4px 6px; text-align: left; vertical-align: top; }
+  th { border-top: 1.5px solid #111; border-bottom: 1px solid #111; }
+  caption { caption-side: top; font-size: 9.5pt; margin-bottom: 4px; text-align: left; }
+  ol, ul { margin: 4px 0; padding-left: 22px; }
+  .refs li { font-size: 9.5pt; margin-bottom: 2px; }
+</style>
+</head>
+<body>
+
+<h1>REPORT TITLE</h1>
+<div class="author">AUTHOR · PROJECT TYPE · MONTH YEAR</div>
+
+<div class="abstract">
+<b>Abstract</b>
+ABSTRACT TEXT
+</div>
+
+<h2>1. Introduction</h2>
+<p>...</p>
+
+<h2>2. System Design</h2>
+<h3>2.1 ...</h3>
+<p>...</p>
+
+<h2>3. Implementation</h2>
+<table>
+<caption>Table 1. Technology stack.</caption>
+<tr><th>Concern</th><th>Choice</th></tr>
+<tr><td>...</td><td>...</td></tr>
+</table>
+
+<h3>3.1 ...</h3>
+<pre>// short excerpt, escaped: &lt; &gt; &amp;</pre>
+<div class="listing">Listing 1. path/to/file.</div>
+<p>...</p>
+
+<h2>4. Verification</h2>
+<p>...</p>
+
+<h2>5. Limitations and Future Work</h2>
+<ul>
+<li>...</li>
+</ul>
+
+<h2>6. Conclusion</h2>
+<p>...</p>
+
+<h2>References</h2>
+<ol class="refs">
+<li>...</li>
+</ol>
+
+</body>
+</html>

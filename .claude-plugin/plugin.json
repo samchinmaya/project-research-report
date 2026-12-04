@@ -1,0 +1,9 @@
+{
+  "name": "project-research-report",
+  "description": "Write an academic-style research report (PDF) about any software project from its real code, tests and git history, saved in the project's docs/ folder.",
+  "version": "0.1.0",
+  "author": { "name": "samchinmaya" },
+  "homepage": "https://github.com/samchinmaya/project-research-report",
+  "license": "MIT",
+  "keywords": ["report", "documentation", "pdf", "research", "skill"]
+}
