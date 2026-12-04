@@ -50,6 +50,7 @@ Writing rules:
 - Report what the code does now, not what the README hopes. If they disagree, say so.
 - Numbers must be traceable to a command you ran or a file you read.
 - Escape `<`, `>` and `&` inside `<pre>` and `<code>` blocks.
+- Keep code lines in listings under about 90 characters; break long calls onto indented continuation lines so nothing wraps mid-expression in the PDF.
 
 ## 4. Render the PDF
 
@@ -62,7 +63,7 @@ The script finds Chrome, Chromium, Edge or Brave and prints the HTML to PDF. If 
 ## 5. Check before handing over
 
 - The PDF exists and has a sensible page count (the script prints it on macOS when possible).
-- Look at the first page if you can render it to an image (macOS: `qlmanage -t -s 1200 -o /tmp <pdf>`; elsewhere `pdftoppm -png -r 80 -f 1 -l 1`). Fix overflowing code or tables.
+- Look at the first page and every page with a code listing or table, rendered to images (macOS: `qlmanage -t -s 1200 -o /tmp <pdf>` for page 1, or PDFKit via `swift` for other pages; elsewhere `pdftoppm -png -r 80 -f <n> -l <n>`). Fix wrapped code lines and overflowing tables, then render again.
 - Delete the temporary folder.
 
 Finish with the path to the PDF, its page count, and two or three lines on what the report covers and the most important limitation it records.

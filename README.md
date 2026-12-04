@@ -15,6 +15,8 @@ The PDF is saved in the project's own `docs/` folder and kept out of git by defa
 
 This skill is the workflow I used to write the research report for my [n8n clone](https://github.com/samchinmaya/n8n), a workflow automation engine built with Bun, Elysia and PostgreSQL: a 10-page paper covering its design, implementation, verification and known limitations. I packaged the same steps and paper layout here so any project can get one.
 
+**Example:** [`examples/n8n-research-report.pdf`](examples/n8n-research-report.pdf) is a 6-page report this skill generated for the n8n clone at its [v0.1.0 release](https://github.com/samchinmaya/n8n/releases/tag/v0.1.0): design, code listings, 11 passing tests, an engine timing probe that shows quadratic growth, and the limitations it found (silently skipped branches, an open webhook, SSRF risk in the HTTP node).
+
 ## Install
 
 In Claude Code:
